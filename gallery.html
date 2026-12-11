@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — VKUSNYAHA</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name">VKUSNYAHA</a>
+      <nav class="desktop-nav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <nav>
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1 data-i18n="gallery_title">Фотогалерея</h1>
+        <p class="page-lead" data-i18n="gallery_lead">Візуальний огляд простору кав'ярні</p>
+      </div>
+    </section>
+
+    <section class="editorial-content">
+      <div class="container gallery-grid">
+        <figure class="gallery-figure">
+          <img src="images/photo-02.jpg" alt="Інтер'єр VKUSNYAHA 1" loading="lazy">
+          <figcaption data-i18n="cap_1">Загальний вигляд зали після оновлення</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/photo-03.jpg" alt="Інтер'єр VKUSNYAHA 2" loading="lazy">
+          <figcaption data-i18n="cap_2">Деталі інтер'єру та місця для сидіння</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/photo-04.jpg" alt="Інтер'єр VKUSNYAHA 3" loading="lazy">
+          <figcaption data-i18n="cap_3">Зона обслуговування</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <span class="brand-name">VKUSNYAHA</span>
+        <p class="footer-address" data-i18n="footer_addr">проспект Миру, 30, Шепетівка, Хмельницька область, Україна, 30400</p>
+      </div>
+      <div class="footer-col">
+        <nav class="footer-nav">
+          <a href="index.html" data-i18n="nav_home">Головна</a>
+          <a href="about.html" data-i18n="nav_about">Про нас</a>
+          <a href="services.html" data-i18n="nav_menu">Меню</a>
+          <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+          <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
