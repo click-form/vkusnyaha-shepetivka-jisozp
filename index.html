@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VKUSNYAHA — Кав'ярня</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name">VKUSNYAHA</a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <nav>
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero-editorial">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-category" data-i18n="hero_cat">Кав'ярня</span>
+          <h1 data-i18n="hero_title">VKUSNYAHA</h1>
+          <p class="hero-subtitle" data-i18n="hero_sub">Популярний заклад із високим рейтингом 4.5 на основі 281 відгуку на Google Maps.</p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+            <a href="contacts.html" class="btn-secondary" data-i18n="btn_route">Прокласти маршрут</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <figure>
+            <img src="images/photo-01.jpg" alt="VKUSNYAHA інтер'єр" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">4.5</span>
+          <span class="stat-label" data-i18n="stat_rating">Рейтинг на Google Maps</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">281</span>
+          <span class="stat-label" data-i18n="stat_reviews">Підтверджених відгуків</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">7/7</span>
+          <span class="stat-label" data-i18n="stat_days">Робота щодня без вихідних</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="highlights_title">Особливості закладу</h2>
+          <p data-i18n="highlights_desc">Підтверджені можливості та зручності для відвідувачів</p>
+        </div>
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <span class="card-tag" data-i18n="tag_format">Формат</span>
+            <h3 data-i18n="hl_1_title">Літній майданчик</h3>
+            <p data-i18n="hl_1_desc">Комфортні місця для сидіння просто неба у теплі дні.</p>
+          </article>
+          <article class="highlight-card">
+            <span class="card-tag" data-i18n="tag_service">Обслуговування</span>
+            <h3 data-i18n="hl_2_title">Їжа із собою</h3>
+            <p data-i18n="hl_2_desc">Можливість взяти улюблені напої та десерти у дорогу.</p>
+          </article>
+          <article class="highlight-card">
+            <span class="card-tag" data-i18n="tag_convenience">Зручності</span>
+            <h3 data-i18n="hl_3_title">Безкоштовний Wi-Fi</h3>
+            <p data-i18n="hl_3_desc">Стабільний інтернет для роботи та відпочинку в залі.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-container">
+        <h2 data-i18n="cta_title">Завітайте до VKUSNYAHA</h2>
+        <p data-i18n="cta_text">Відкриті щодня з ранку до вечора. Актуальна адреса та схема проїзду доступні на сторінці контактів.</p>
+        <a href="contacts.html" class="btn-primary" data-i18n="cta_btn">Перейти до контактів</a>
+      </div>
+    </section>
+  <section class="reserve-call"><a class="reserve-submit" href="booking.html"><span data-booking-i18n="1">Забронювати столик</span></a></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <span class="brand-name">VKUSNYAHA</span>
+        <p class="footer-address" data-i18n="footer_addr">проспект Миру, 30, Шепетівка, Хмельницька область, Україна, 30400</p>
+      </div>
+      <div class="footer-col">
+        <nav class="footer-nav">
+          <a href="index.html" data-i18n="nav_home">Головна</a>
+          <a href="about.html" data-i18n="nav_about">Про нас</a>
+          <a href="services.html" data-i18n="nav_menu">Меню</a>
+          <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+          <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
