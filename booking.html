@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронювання — VKUSNYAHA</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name">VKUSNYAHA</a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <nav>
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="reserve-page"><section class="reserve-intro"><span class="reserve-kicker">VKUSNYAHA</span><h1 data-booking-i18n="1">Забронювати столик</h1><p data-booking-i18n="2">Оберіть дату, час і кількість гостей.</p><a href="contacts.html" data-booking-i18n="0">Бронювання</a></section><section class="reserve-panel"><form id="demo-reservation"><div class="reserve-grid"><label><span data-booking-i18n="3">Дата</span><input required type="date" name="date"></label><label><span data-booking-i18n="4">Час</span><input required type="time" name="time"></label><label><span data-booking-i18n="5">Кількість гостей</span><input required type="number" min="1" max="30" value="2" name="guests"></label><label><span data-booking-i18n="6">Ім’я</span><input required type="text" autocomplete="name" name="name"></label><label><span data-booking-i18n="7">Телефон</span><input required type="tel" autocomplete="tel" name="phone"></label><label class="reserve-wide"><span data-booking-i18n="8">Коментар (необов’язково)</span><textarea name="comment" rows="3"></textarea></label></div><button type="submit" class="reserve-submit"><span data-booking-i18n="9">Забронювати</span></button><p id="reserve-status" role="status" hidden></p></form></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <span class="brand-name">VKUSNYAHA</span>
+        <p class="footer-address" data-i18n="footer_addr">проспект Миру, 30, Шепетівка, Хмельницька область, Україна, 30400</p>
+      </div>
+      <div class="footer-col">
+        <nav class="footer-nav">
+          <a href="index.html" data-i18n="nav_home">Головна</a>
+          <a href="about.html" data-i18n="nav_about">Про нас</a>
+          <a href="services.html" data-i18n="nav_menu">Меню</a>
+          <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+          <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
